@@ -3,6 +3,7 @@
 A luxury Indian ethnic wear and bridal couture e-commerce web application built with **React**, **TypeScript**, **Vite**, and **Framer Motion**. Designed with an editorial layout, smooth motion transitions, and a warm heritage color palette.
 
 ---
+ 🌐 Live Demo 🔗 **[View Live Website](https://rajshree-ethnic.vercel.app/)**
 
 ## ✨ Features
 
