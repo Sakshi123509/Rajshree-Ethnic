@@ -2153,6 +2153,158 @@ h2 em {
     bottom: 18px;
   }
 }
+
+/* ========================================
+   RESPONSIVE FOOTER - RAJSHREE WEARS
+======================================== */
+
+/* Tablet */
+@media (max-width: 1050px) {
+  .site-footer {
+    padding: 60px 30px 22px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 35px 25px;
+    padding-bottom: 50px;
+  }
+
+  .footer-note {
+    grid-column: 1 / -1;
+    border-left: none;
+    border-top: 1px solid rgba(255, 253, 250, 0.22);
+    padding: 25px 0 0;
+  }
+
+  .footer-note p {
+    max-width: 400px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  .site-footer {
+    padding: 48px 22px 22px;
+    background-color: #201210;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 20px;
+    padding-bottom: 35px;
+  }
+
+  /* Brand section */
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-brand img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .footer-brand > span {
+    font-size: 19px;
+    letter-spacing: 0.2em;
+  }
+
+  .footer-brand p {
+    max-width: 300px;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  /* Footer columns */
+  .footer-column {
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .footer-label {
+    font-size: 10px;
+    margin-bottom: 8px;
+    letter-spacing: 0.13em;
+  }
+
+  .footer-column a {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  /* Editorial note */
+  .footer-note {
+    grid-column: 1 / -1;
+    border-left: none;
+    border-top: 1px solid rgba(255, 253, 250, 0.22);
+    padding: 25px 0 0;
+  }
+
+  .footer-note p {
+    font-size: 23px;
+    max-width: 300px;
+    margin: 12px 0 16px;
+  }
+
+  .footer-note a {
+    font-size: 10px;
+  }
+
+  /* Social icons */
+  .socials {
+    gap: 10px;
+  }
+
+  .socials a {
+    width: 34px;
+    height: 34px;
+  }
+
+  /* Bottom section */
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 17px;
+    padding-top: 20px;
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+  .footer-bottom div {
+    flex-wrap: wrap;
+    gap: 10px 18px;
+  }
+
+  .payment-icons {
+    font-size: 11px;
+  }
+}
+
+/* Small mobile devices */
+@media (max-width: 400px) {
+  .site-footer {
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+
+  .footer-top {
+    gap: 28px 14px;
+  }
+
+  .footer-column a {
+    font-size: 11px;
+  }
+
+  .footer-note p {
+    font-size: 21px;
+  }
+
+  .footer-bottom {
+    font-size: 9px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
